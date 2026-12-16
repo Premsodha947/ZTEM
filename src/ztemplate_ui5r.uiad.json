@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "template store",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Template Store"
+  },
+  "ui5AppDetails": {
+    "appId": "ztemplate"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_3193C444CFAB0079CCCD9011AB98B4BEE2E7E371_TM",
+    "semanticObject": "ztemplate",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_3193C444CFAB0079CCCD9011AB98B4BEE2E7E371_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Template Store"
+      }
+    }
+  ]
+}
